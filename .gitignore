@@ -7,3 +7,12 @@
 
 __pycache__/
 *.pyc
+
+# not to spoil
+data/
+submission*.csv
+submission*.txt
+.venv/
+.ipynb_checkpoints/
+catboost_info/data/
+data/
