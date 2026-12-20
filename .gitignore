@@ -1,0 +1,9 @@
+# macOS system files
+.DS_Store
+
+# environment
+.env
+.venv/
+
+__pycache__/
+*.pyc
